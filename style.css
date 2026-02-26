@@ -1,0 +1,129 @@
+/* .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: antiquewhite;
+  height: 400px;
+  gap: 20px;
+  width: 600px;
+}
+.box1{
+z-index: 3;
+background-color: aquamarine;
+text-align: center;
+height: 100px;
+width: 100px;
+}
+.box2{
+    position: relative;
+  right: 50px;
+    z-index: 2;
+    background-color: chocolate;
+    text-align: center;
+    height: 100px;
+width: 100px;
+}
+.box3{
+    z-index: 1;
+    position: relative;
+    top: 50px;
+    right: 240px;
+    background-color:palevioletred;
+    text-align: center;
+    height: 100px;
+width: 100px;
+}
+.box4{
+    position: relative;
+    top: 50px;
+    right: 290px;
+    z-index: 4;
+    background-color:plum;
+    text-align: center;
+    height: 100px;
+width: 100px;
+} */
+ body{
+    background-image: url(./4.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+ }
+ h1{
+    font-family: "Festive", cursive;
+    font-size: 40px;
+    color: palevioletred;
+ }
+ button{
+    background-color: palevioletred;
+    color: white;
+    font-weight: bold;
+    padding: 18px 25px;
+    border: none;
+    font-size: 15px;
+    border-radius: 20px;
+ }
+ button:hover{
+    background-color: bisque;
+    color: palevioletred;
+    font-weight: bold;
+    border: palevioletred 3px solid;
+    cursor: pointer;
+ }
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    justify-content: center;
+    align-items: center;
+    height: 800px;
+    /* wrap , no-wrap , wrap-reverse  */
+}
+.box1{
+    background-color: rgb(246, 236, 228);
+    color: rgb(0, 0, 0);
+    border-radius: 50px;
+    width: 400px;
+    text-align: center;
+    padding: 40px;
+    box-shadow: 10px 10px 20px gray;
+     transition: 2s all;
+     
+}
+.box2{
+    background-color: rgb(246, 236, 228);
+    border-radius: 50px;
+     text-align: center;
+     width: 400px;
+    color: rgb(0, 0, 0);
+    padding: 40px;
+    box-shadow: 10px 10px 20px gray;
+     transition: 2s all;
+}
+.box3{
+    background-color: rgb(246, 236, 228);
+     text-align: center;
+     border-radius: 50px;
+     width: 400px;
+    color: rgb(0, 0, 0);
+    padding: 40px;
+    box-shadow: 10px 10px 20px gray;
+    transition: 2s all;
+}
+.box1:hover{
+    transform:translateY(-30px);
+}
+
+.box2:hover{
+    transform:translateY(-30px);
+}
+.box3:hover{
+    transform:translateY(-30px);
+}
+img{
+    width: 300px;
+    height: 300px;
+}
+img:hover{
+    filter: grayscale();
+}
